@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <title>Réka &amp; Ákos — Esküvői Meghívó | 2027. június 5.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Sok szeretettel meghívunk esküvőnkre! Helyszín: Árnyas Panzió, Gödöllő. Érintsd meg a borítékot a részletekért.">
+  <meta name="robots" content="noindex">
+
+  <!-- OpenGraph (a közösségi botok nem futtatnak JS-t, ezért statikus) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kocsanyakos.github.io/eskuvo/">
+  <meta property="og:site_name" content="Réka &amp; Ákos esküvője">
+  <meta property="og:title" content="Réka &amp; Ákos — Esküvői Meghívó | 2027. június 5.">
+  <meta property="og:description" content="Sok szeretettel meghívunk esküvőnkre! Helyszín: Árnyas Panzió, Gödöllő. Érintsd meg a borítékot a részletekért.">
+  <meta property="og:image" content="https://reka-akos-eskuvo-2027.web.app/assets/images/og-envelope-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="hu_HU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#FAF7F2">
+  <link rel="icon" type="image/svg+xml" href="/eskuvo/favicon.svg">
+
+  <script>
+    // ⚠️ A cél-URL EGYETLEN helye. Saját domain élesítésekor csak ezt írd át
+    //    (és a lenti <noscript> / gomb href-et), az index.html és a 404.html fájlban is.
+    var TARGET_BASE_URL = 'https://reka-akos-eskuvo-2027.web.app/';
+
+    (function () {
+      // A /eskuvo/ utáni alútvonal (404.html esetén) + paraméterek + horgony továbbvitele
+      var path = window.location.pathname.replace(/^\/eskuvo\/?/, '').replace(/^index\.html$/, '');
+      var target = TARGET_BASE_URL + path + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://reka-akos-eskuvo-2027.web.app/">
+  </noscript>
+
+  <style>
+    :root { --paper: #FAF7F2; --forest: #1F4731; --caramel: #A57E59; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex; align-items: center; justify-content: center;
+      padding: 24px;
+      background: var(--paper);
+      color: var(--forest);
+      font-family: Georgia, 'Times New Roman', serif;
+      text-align: center;
+    }
+    .card {
+      max-width: 420px; width: 100%;
+      padding: 40px 28px;
+      border: 2px solid var(--caramel);
+      outline: 1px solid var(--caramel);
+      outline-offset: 6px;
+      border-radius: 6px;
+      background: var(--paper);
+    }
+    .card img { width: 56px; height: 56px; margin-bottom: 16px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; font-weight: normal; letter-spacing: .02em; }
+    .date { margin: 0 0 28px; color: var(--caramel); font-size: 1.05rem; letter-spacing: .08em; }
+    .btn {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: var(--forest);
+      color: var(--paper);
+      text-decoration: none;
+      font-size: 1rem;
+      letter-spacing: .04em;
+    }
+    .btn:hover, .btn:focus-visible { background: #173826; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="/eskuvo/favicon.svg" alt="" width="56" height="56">
+    <h1>Réka &amp; Ákos</h1>
+    <p class="date">2027. június 5.</p>
+    <a id="open-invite" class="btn" href="https://reka-akos-eskuvo-2027.web.app/">Meghívó megnyitása</a>
+  </main>
+  <script>
+    // A gomb is vigye tovább a paramétereket, ha az automatikus átirányítás valamiért elakadna
+    document.getElementById('open-invite').href =
+      TARGET_BASE_URL + window.location.search + window.location.hash;
+  </script>
+</body>
+</html>
